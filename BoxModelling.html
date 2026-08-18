@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Modelling</title>
+
+    <style>
+        .box {
+            width: 300px;
+            height: 400px;
+            border-top: 2px solid #333;
+            border-bottom: 2px solid #333;
+            border-left: 2px dotted #333;
+            border-right: 2px dotted #333;
+            padding: 20px;
+            margin: 50px auto;
+            text-align: center;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .box img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            border: 2px dotted #333;
+            margin: 0 auto;
+        }
+
+        .box h1 {
+            font-size: 24px;
+            margin-top: 10px;
+        }
+
+        .box h4 {
+            font-size: 16px;
+            color: #555;
+        }
+
+        .Profile {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #136808;
+            color: white;
+             border-top: 2px solid #333;
+            border-bottom: 2px solid #333;
+            border-left: 2px dotted #333;
+            border-right: 2px dotted #333;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .Profile:hover {
+            background-color: hsl(295, 71%, 77%);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+
+        <img src="C:\Users\ELCOT\Pictures\Screenshots\Screenshot 2026-08-17 153938.png" alt="Student Profile">
+
+        <h1>Student Profile</h1>
+
+        <h4>
+            I am a beginner learning HTML and CSS web development.
+        </h4>
+
+        <button class="Profile">View Profile</button>
+
+    </div>
+
+</body>
+</html>

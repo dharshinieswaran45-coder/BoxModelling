@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Featured Products</title>
+
+<style>
+*{box-sizing:border-box}
+body{font-family:Arial;padding:30px}
+
+.products{display:flex;gap:20px}
+
+.product{
+    width:270px;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    box-shadow:0 3px 10px #ddd
+}
+
+.image-box{
+    height:200px;
+    padding:10px;
+    background:#f8dcae;
+    border-radius:8px
+}
+
+.image-box img{
+    width:100%;
+    height:100%;
+    object-fit:contain
+}
+
+h1{font-size:28px}
+h2{font-size:16px;height:45px}
+
+.price{
+    color:#e59b18;
+    font-weight:bold;
+}
+
+.old{
+    color:#aaa;
+    text-decoration:line-through;
+    font-size:13px;
+}
+
+.cart{
+    width:100%;
+    padding:10px;
+    border-radius:6px;
+    background:#459211;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Featured Products</h1>
+
+<div class="products">
+
+<div class="product">
+<div class="image-box">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSKjqP6IKtpes1QTUJbWaRyiEBwYUAsk1Ht-SJzbj9KSGAuoT2-kIZj0kHG6hG9JIX9QzWngM4KTcFkfu0U3yg_neaNFIfM1JA28XXHDI6Edzpw6gNk3U-r9w">
+</div>
+<h2>Speaker</h2>
+<p class="price">$540 <s class="old">$690</s></p>
+<button class="cart">Add to cart</button>
+</div>
+
+<div class="product">
+<div class="image-box">
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500">
+</div>
+<h2>HPLaptop - Core i7</h2>
+<p class="price">$1200 <s class="old">$1350</s></p>
+<button class="cart">Add to cart</button>
+</div>
+
+<div class="product">
+<div class="image-box">
+<img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500">
+</div>
+<h2>Keyboard</h2>
+<p class="price">$200</p>
+<button class="cart">Add to cart</button>
+</div>
+
+<div class="product">
+<div class="image-box">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSgETGOtC6xB2gENQF5dXfZdZywkoV0M5Fxt3VSfNNxfZLuzL2z9Q-o1Qz4_riRzxQwzdonqTZosFHLRZB2QXiffs5EgVHmfPFBru6KGGbNlR73r8AWe4zabw">
+</div>
+<h2>Printer</h2>
+<p class="price">$199 <s class="old">$250</s></p>
+<button class="cart">Add to cart</button>
+</div>
+
+</div>
+
+</body>
+</html>
